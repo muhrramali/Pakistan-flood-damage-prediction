@@ -1,0 +1,7 @@
+model,houses_mae_log,fatalities_mae_log
+Training mean,0.941,0.440
+Province mean,0.929,0.430
+Random forest,1.111,0.407
+XGBoost,1.048,0.483
+Original gated,1.454,0.412
+Nested gated,1.416,0.417

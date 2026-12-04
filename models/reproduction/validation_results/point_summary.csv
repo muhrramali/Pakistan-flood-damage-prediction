@@ -1,0 +1,17 @@
+outcome,design,model,mae_log
+deaths,forward_event,mean,0.3730814884007023
+deaths,forward_event,ridge,0.7529904051799139
+deaths,random_rows,mean,0.4596097936561637
+deaths,random_rows,ridge,0.4400934128054573
+deaths,unseen_district,mean,0.49409437656679944
+deaths,unseen_district,ridge,0.44606529393778094
+deaths,unseen_event,mean,0.4398176576881406
+deaths,unseen_event,ridge,0.8191709808274561
+houses_damaged,forward_event,mean,0.9298127030590994
+houses_damaged,forward_event,ridge,1.384823810215539
+houses_damaged,random_rows,mean,0.800546178920246
+houses_damaged,random_rows,ridge,0.817227567676978
+houses_damaged,unseen_district,mean,0.8081988977637614
+houses_damaged,unseen_district,ridge,0.7890708887843405
+houses_damaged,unseen_event,mean,0.940567342258355
+houses_damaged,unseen_event,ridge,1.4891638808280196
